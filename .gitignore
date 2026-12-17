@@ -1,0 +1,8 @@
+node_modules/
+build/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+_backup_integracao_antiga_*/
